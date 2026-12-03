@@ -1,0 +1,10 @@
+:root {
+  --primary-color: #6938E8;
+  --sidebar-color: #17152F;
+  --background-color: #F7F7FC;
+  --success-color: #16A34A;
+  --danger-color: #EF4444;
+}
+
+@import "tailwindcss"
+
