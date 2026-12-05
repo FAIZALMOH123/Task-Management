@@ -8,6 +8,7 @@ import {
   FaCheckSquare,
 } from "react-icons/fa";
 
+import { Link } from 'react-router-dom';
 
 const Sidebar = () => {
   return (
@@ -23,12 +24,12 @@ const Sidebar = () => {
       </div>
 
       <ul className=" text-2xl text-white flex flex-col gap-7 ml-4">
-        <li className="flex items-center transition-all duration-300 ease-in-out  hover:bg-[#6938E8] py-3  rounded cursor-pointer">
+        <Link to={"/"} className="flex items-center transition-all duration-300 ease-in-out  hover:bg-[#6938E8] py-3  rounded cursor-pointer">
           <FaHome className="mr-2" /> Dashboard
-        </li>
-        <li className="flex items-center transition-all duration-300 ease-in-out  hover:bg-[#6938E8] py-3 w-full rounded cursor-pointer ">
+        </Link>
+        <Link to={"/my-task"}  className="flex items-center transition-all duration-300 ease-in-out  hover:bg-[#6938E8] py-3 w-full rounded cursor-pointer ">
           <FaTasks className="mr-2" /> My Tasks
-        </li>
+        </Link>
         <li className="flex items-center transition-all duration-300 ease-in-out  hover:bg-[#6938E8] py-3 w-full rounded cursor-pointer">
           <FaCalendarAlt className="mr-2" /> Calender
         </li>
