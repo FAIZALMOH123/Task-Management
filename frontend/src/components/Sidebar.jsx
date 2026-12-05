@@ -30,9 +30,9 @@ const Sidebar = () => {
         <Link to={"/my-task"}  className="flex items-center transition-all duration-300 ease-in-out  hover:bg-[#6938E8] py-3 w-full rounded cursor-pointer ">
           <FaTasks className="mr-2" /> My Tasks
         </Link>
-        <li className="flex items-center transition-all duration-300 ease-in-out  hover:bg-[#6938E8] py-3 w-full rounded cursor-pointer">
+        <Link to={"/calender"} className="flex items-center transition-all duration-300 ease-in-out  hover:bg-[#6938E8] py-3 w-full rounded cursor-pointer">
           <FaCalendarAlt className="mr-2" /> Calender
-        </li>
+        </Link>
         <li className="flex items-center transition-all duration-300 ease-in-out  hover:bg-[#6938E8] py-3 w-full rounded cursor-pointer">
           <FaCog className="mr-2" /> Settings
         </li>
